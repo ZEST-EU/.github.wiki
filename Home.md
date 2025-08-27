@@ -12,9 +12,9 @@ This GitHub Project & Wiki present a collection of software components developed
     4. [AI Decision Making and Control](http://github.com/ZEST-EU/.github/wiki/AI-Decision-Making-and-Control)
 3. [ZEST Domain Modeling](https://github.com/ZEST-EU/.github/wiki/#3-zest-domain-modeling)
     1. [Fermentation Process](https://github.com/ZEST-EU/.github/wiki/Fermentation-Process) 
-    3. Entities, Parameters and Relationships
-    4. Data Model and Taxonomy
-    5. ZEST Digital Platform Interfaces 
+    3. [Entities, Parameters and Relationships](https://github.com/ZEST-EU/.github/wiki/Entities,-Parameters-and-Relationships)
+    4. [Data Model and Taxonomy](https://github.com/ZEST-EU/.github/wiki/Data-Model-and-Taxonomy)
+    5. [ZEST Digital Platform Interfaces]() 
     3. Overview Diagram for the ZEST Domain
 4. [Architecture Specification](https://github.com/ZEST-EU/.github/wiki/#4-architecture-specification)
     1. Data management Platform
