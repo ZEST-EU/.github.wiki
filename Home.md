@@ -11,7 +11,7 @@ This GitHub Project & Wiki present a collection of software components developed
     3. [Digital Modeling Framework](https://github.com/ZEST-EU/.github/wiki/Digital-Modeling-Framework)
     4. [AI Decision Making and Control](http://github.com/ZEST-EU/.github/wiki/AI-Decision-Making-and-Control)
 3. [ZEST Domain Modeling](https://github.com/ZEST-EU/.github/wiki/#3-zest-domain-modeling)
-    1. Fermentation process 
+    1. Fermentation Process 
     3. Entities, Parameters and Relationships
     4. Data model and Taxonomy
     5. ZEST Digital Platform Interfaces 
