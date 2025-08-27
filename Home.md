@@ -8,8 +8,8 @@ This GitHub Project & Wiki present a collection of software components developed
 2. [Functional Components and groups](https://github.com/ZEST-EU/.github/wiki/#2-functional-components-and-groups)
     1. [Data Management Platform](https://github.com/ZEST-EU/.github/wiki/Data-Management-Platform)
     2. [BioPC](https://github.com/ZEST-EU/.github/wiki/BioPC)
-    3. Digital Modeling Framework
-    4. AI Decision making and control
+    3. [Digital Modeling Framework](https://github.com/ZEST-EU/.github/wiki/Digital-Modeling-Framework)
+    4. [AI Decision Making and Control](http://github.com/ZEST-EU/.github/wiki/AI-Decision-Making-and-Control)
 3. [ZEST Domain Modeling](https://github.com/ZEST-EU/.github/wiki/#3-zest-domain-modeling)
     1. Fermentation process 
     3. Entities, Parameters and Relationships
