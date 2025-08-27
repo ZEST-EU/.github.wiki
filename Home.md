@@ -18,9 +18,9 @@ This GitHub Project & Wiki present a collection of software components developed
     3. [Overview Diagram for the ZEST Domain](https://github.com/ZEST-EU/.github/wiki/Overview-Diagram-for-the-ZEST-Domain)
 4. [Architecture Specification](https://github.com/ZEST-EU/.github/wiki/#4-architecture-specification)
     1. [ZEST Data Management Platform](https://github.com/ZEST-EU/.github/wiki/ZEST-Data-Management-Platform)
-    2. Interface with and control of fermenters - BioPC 
-    3. Digital Models
-    4. AI Based Decision Making
+    2. [Interface with and Control of Fermenters - BioPC](https://github.com/ZEST-EU/.github/wiki/Interface-with-and-Control-of-Fermenters-%E2%80%90-BioPC) 
+    3. [Digital Models](https://github.com/ZEST-EU/.github/wiki/Digital-Models)
+    4. [AI Based Decision Making](https://github.com/ZEST-EU/.github/wiki/AI-Based-Decision-Making)
 
 
 # 1. ZEST Digital Platform
