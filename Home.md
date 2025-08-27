@@ -13,7 +13,7 @@ This GitHub Project & Wiki present a collection of software components developed
 3. [ZEST Domain Modeling](https://github.com/ZEST-EU/.github/wiki/#3-zest-domain-modeling)
     1. [Fermentation Process](https://github.com/ZEST-EU/.github/wiki/Fermentation-Process) 
     3. Entities, Parameters and Relationships
-    4. Data model and Taxonomy
+    4. Data Model and Taxonomy
     5. ZEST Digital Platform Interfaces 
     3. Overview Diagram for the ZEST Domain
 4. [Architecture Specification](https://github.com/ZEST-EU/.github/wiki/#4-architecture-specification)
