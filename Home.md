@@ -14,8 +14,8 @@ This GitHub Project & Wiki present a collection of software components developed
     1. [Fermentation Process](https://github.com/ZEST-EU/.github/wiki/Fermentation-Process) 
     3. [Entities, Parameters and Relationships](https://github.com/ZEST-EU/.github/wiki/Entities,-Parameters-and-Relationships)
     4. [Data Model and Taxonomy](https://github.com/ZEST-EU/.github/wiki/Data-Model-and-Taxonomy)
-    5. [ZEST Digital Platform Interfaces]() 
-    3. Overview Diagram for the ZEST Domain
+    5. [ZEST Digital Platform Interfaces](https://github.com/ZEST-EU/.github/wiki/ZEST-Digital-Platform-Interfaces) 
+    3. [Overview Diagram for the ZEST Domain](https://github.com/ZEST-EU/.github/wiki/Overview-Diagram-for-the-ZEST-Domain)
 4. [Architecture Specification](https://github.com/ZEST-EU/.github/wiki/#4-architecture-specification)
     1. Data management Platform
     2. Interface with and control of fermenters - BioPC 
