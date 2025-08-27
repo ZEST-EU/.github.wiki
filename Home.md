@@ -30,7 +30,7 @@ The main components of the ZEST digital platform are depicted below.
 <img width="512" height="258" alt="digital platform" src="https://github.com/user-attachments/assets/99b1494e-50ba-4859-8a69-4fc430f1aede" />
 
 
-# 2. Functional Components and groups
+# 2. Functional Components and Groups
 By specifying the functional components and their grouping we are able to specify the overall functional map of the ZEST digital platform and clearly define development and integration tasks for participating partners effectively and efficiently utilizing their core expertise. 
 
 # 3. ZEST Domain Modeling
