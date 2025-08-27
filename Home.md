@@ -2,3 +2,23 @@ This is a public Wiki page dedicated to the [ZEST project](https://zest-project.
 
 This GitHub Project & Wiki present a collection of software components developed for the purpose of the project, documentation, examples, and links to relevant resources used in the project.
 
+# Table of Contents
+
+1. ZEST Digital Platform
+2. Functional Components and groups
+    1. Data Management Platform
+    2. BioPC
+    3. Digital Modeling Framework
+    4. AI Decision making and control
+3. ZEST Domain Modeling
+    1. Fermentation process 
+    3. Entities, Parameters and Relationships
+    4. Data model and Taxonomy
+    5. ZEST Digital Platform Interfaces 
+    3. Overview Diagram for the ZEST Domain
+4. Architecture Specification
+    1. Data management Platform
+    2. Interface with and control of fermenters - BioPC 
+    3. Digital Models
+    4. AI Based Decision Making
+
