@@ -1,0 +1,5 @@
+The ZEST data management platform is the main hub for data flow management and data storage. The main architectural components are depicted below.
+
+<img width="952" height="839" alt="dmp" src="https://github.com/user-attachments/assets/d3267d3e-21e0-409d-b739-37281b8c35b2" />
+
+The ZEST Data Platform manages both northbound and southbound data streams. Northbound streams handle data exchanges with the web dashboard, digital models, and AI control services, while southbound streams manage communications with BioPC and other field equipment. In addition to data streaming, the platform is responsible for managing context information, which often requires real-time updates regarding the states of monitored entities. To facilitate this, services monitoring bioreactors, the fermentation process, and digital model simulations need to subscribe to events representing observed states and data availability. The Orion Context Broker addresses this need by providing publish-subscribe functionality, enabling responsive and continuous monitoring of key processes.
