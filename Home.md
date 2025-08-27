@@ -4,7 +4,7 @@ This GitHub Project & Wiki present a collection of software components developed
 
 # Table of Contents
 
-1. [ZEST Digital Platform](https://github.com/ZEST-EU/.github/wiki/Home/_edit#1-zest-digital-platform)
+1. [ZEST Digital Platform](https://github.com/ZEST-EU/.github/wiki/Home/#1-zest-digital-platform)
 2. Functional Components and groups
     1. Data Management Platform
     2. BioPC
