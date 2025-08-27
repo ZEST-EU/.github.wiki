@@ -1,0 +1,6 @@
+BioPC serves as a bridge between a PLC controlling the bioprocess and higher-level control logic of the ZEST digital platform by utilizing the OPC UA protocol for seamless and standardized communication. This setup ensures interoperability and efficient data exchange across the system.
+
+OPC UA (Open Platform Communications Unified Architecture) is a widely accepted industry standard for secure, reliable, and standardized communication across industrial applications. Its adoption in various sectors, including manufacturing, automation, and bioprocessing, has solidified OPC UA as a key protocol for enabling interoperability between diverse systems and devices. As an industry-standard solution, OPC UA offers robust features such as platform independence, scalability, and high security, making it ideal for integrating complex systems in a bioprocessing environment. The protocol’s ability to facilitate seamless communication between devices, controllers, and third-party applications ensures reliable data exchange and real-time monitoring, which are essential for optimizing bioprocess control.
+
+This foundation of OPC UA allows BioPC to efficiently manage communication between the PLC, which controls the bioprocess, and external applications, ensuring that all systems operate in harmony and meet the required process standards.
+
