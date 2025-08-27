@@ -1,0 +1,7 @@
+BioPC is a visual programming bioprocess control development application from the ZEST consortium partner BNET. The BioPC supports creation and implementation of custom control for biotechnological processes alongside data gathering, process modelling and process optimization.
+
+The operation principle of BioPC is based on the introduction of a Second Control Level into the standard bioreactor control scheme. In this case, the process logical controller (PLC) interfaces directly with all available sensors and actuators present in the bioreactor system, and based on the built-in logic implements necessary control actions, i.e., sends control signal to actuators/receives signals from sensors (Base Control Level). In parallel, process data is also passed to BioPC through applicable APIs (OPC UA protocol). The application then processes the data and sends tasks back to the PLC (depending on the user defined algorithm). The BioPC further integrates with the Third Control Level represented in the ZEST digital modelling and AI decision making framework. 
+
+The main task of the BioPC is to provide the user the opportunity to create custom algorithms for controlling analogue pumps, mixers and other standard bioreactor automation instruments, alongside online data acquisition, processing and utilization, i.e., for managing and controlling the bioprocess control.
+
+<img width="512" height="287" alt="bio" src="https://github.com/user-attachments/assets/1a78e9a2-f574-4e4b-8386-d9cba93be1fe" />
